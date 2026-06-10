@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Deepa Jain, Senior ML Engineer specializing in GenAI, RAG systems, and MLOps. Explore technical projects, ML architectures, and career timeline.">
+    <meta name="keywords" content="ML Engineer, Deepa Jain, AI Engineer, Data Scientist, GenAI, MLOps, RAG, PyTorch, LangChain, Resume">
+    <meta name="author" content="Deepa Jain">
+    <title>Deepa Jain | Senior ML Engineer | GenAI & Data Science Specialist</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-mode">
+
+    <!-- Neural Network Background Canvas -->
+    <canvas id="neural-canvas"></canvas>
+
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="header-container">
+            <a href="#" class="logo" id="nav-logo">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-text">Deepa.AI</span>
+                <span class="logo-bracket">/&gt;</span>
+            </a>
+            
+            <nav class="nav" id="nav-menu">
+                <a href="#about" class="nav-link active">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#contact" class="nav-link nav-btn">Get In Touch</a>
+            </nav>
+            
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main class="main-content">
+        
+        <!-- Hero Section -->
+        <section id="about" class="section hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge glow-cyan">Available for Opportunities</div>
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="gradient-text">Deepa Jain</span>
+                    </h1>
+                    <h2 class="hero-subtitle">Senior Automation Engineer</h2>
+                    <p class="hero-description">
+                        I architect production-grade LLM applications, hallucination-resistant RAG pipelines, and automated high-throughput data ingestion workflows. Currently pursuing M.Tech in Data Science &amp; AI (IIIT Dharwad - Remote). Driven to leverage advanced Data Science and AI methodologies to architect, scale, and deploy high-impact intelligent products.
+                    </p>
+                    
+                    <div class="hero-actions">
+                        <a href="Deepa_Jain_Resume.pdf" class="btn btn-primary" download id="download-resume-hero">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+                            Download Resume
+                        </a>
+                        <a href="#projects" class="btn btn-secondary" id="view-projects-hero">
+                            Explore Projects
+                        </a>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://linkedin.com/in/deepa-jain-a110771b0" target="_blank" rel="noopener" class="social-icon" id="link-linkedin" title="LinkedIn">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                        </a>
+                        <a href="mailto:deepajain2926@gmail.com" class="social-icon" id="link-email" title="Email">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                        </a>
+                        <a href="https://github.com/DeepaJain29" target="_blank" rel="noopener" class="social-icon" id="link-github" title="GitHub">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Graphic/Visual Frame: Neural network summary card or code mock -->
+                <div class="hero-visual">
+                    <div class="code-terminal">
+                        <div class="terminal-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                            <span class="terminal-title">deepa_agent.py</span>
+                        </div>
+                        <div class="terminal-body font-mono">
+                            <p class="code-line"><span class="keyword">import</span> agents, ml_pipeline, rag_eval</p>
+                            <p class="code-line"><br></p>
+                            <p class="code-line"><span class="class-def">class</span> <span class="class-name">MLEngineer</span>:</p>
+                            <p class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;def <span class="func-name">__init__</span>(self):</p>
+                            <p class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self.name = <span class="string">"Deepa Jain"</span></p>
+                            <p class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self.experience = <span class="number">3.0</span>  <span class="comment"># Years</span></p>
+                            <p class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self.focus = [<span class="string">"GenAI"</span>, <span class="string">"RAG"</span>, <span class="string">"MLOps"</span>]</p>
+                            <p class="code-line"><br></p>
+                            <p class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;def <span class="func-name">optimize_workflow</span>(self, status):</p>
+                            <p class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;reduction = <span class="number">0.40</span> <span class="comment"># 40% time savings</span></p>
+                            <p class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;metrics = rag_eval.verify(faithfulness=<span class="number">0.92</span>)</p>
+                            <p class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">return</span> f<span class="string">"Success: {metrics.status} | workload_reduced={reduction*100}%"</span></p>
+                            <p class="code-line"><br></p>
+                            <p class="code-line">deepa = MLEngineer()</p>
+                            <p class="code-line">print(deepa.optimize_workflow(<span class="string">"production"</span>))</p>
+                            <p class="code-line-output">&gt;&gt;&gt; Success: Compliant | workload_reduced=40.0%</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Key Impact Metrics Section -->
+        <section class="section metrics-section">
+            <div class="container">
+                <div class="metrics-grid">
+                    <div class="metric-card glow-card">
+                        <div class="metric-num gradient-text">3+</div>
+                        <div class="metric-label">Years Experience in ML &amp; AI</div>
+                    </div>
+                    <div class="metric-card glow-card">
+                        <div class="metric-num gradient-text">30-40%</div>
+                        <div class="metric-label">Manual Workload Reduction</div>
+                    </div>
+                    <div class="metric-card glow-card">
+                        <div class="metric-num gradient-text">99.8%</div>
+                        <div class="metric-label">Web Scraper Pipeline Uptime</div>
+                    </div>
+                    <div class="metric-card glow-card">
+                        <div class="metric-num gradient-text">0.92</div>
+                        <div class="metric-label">RAG Faithfulness Score</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Matrix Section -->
+        <section id="skills" class="section skills-section">
+            <div class="container">
+                <div class="section-title-wrap">
+                    <h2 class="section-title">Core <span class="gradient-text">Expertise</span></h2>
+                    <p class="section-subtitle">Proficiencies classified across core engineering and intelligence disciplines.</p>
+                </div>
+
+                <div class="skills-tabs">
+                    <button class="skills-tab-btn active" data-category="genai" id="tab-genai">GenAI &amp; NLP</button>
+                    <button class="skills-tab-btn" data-category="ml" id="tab-ml">ML &amp; Deep Learning</button>
+                    <button class="skills-tab-btn" data-category="mlops" id="tab-mlops">MLOps &amp; Infra</button>
+                    <button class="skills-tab-btn" data-category="data" id="tab-data">Data &amp; Viz</button>
+                </div>
+
+                <div class="skills-grid" id="skills-grid-container">
+                    <!-- GenAI Content (Default Active) -->
+                    <div class="skills-category-content active" data-category="genai">
+                        <div class="skill-bar-card">
+                            <div class="skill-info">
+                                <span class="skill-name">LangChain &amp; LangGraph</span>
+                                <span class="skill-val">90%</span>
+                            </div>
+                            <div class="skill-progress-wrap"><div class="skill-progress" style="width: 90%"></div></div>
+                            <p class="skill-desc">Multi-agent workflows, Map-Reduce agentic cycles, custom chains.</p>
+                        </div>
+                        <div class="skill-bar-card">
+                            <div class="skill-info">
+                                <span class="skill-name">RAG (Retrieval-Augmented Gen)</span>
+                                <span class="skill-val">92%</span>
+                            </div>
+                            <div class="skill-progress-wrap"><div class="skill-progress" style="width: 92%"></div></div>
+                            <p class="skill-desc">Context parsing, chunking optimization, hybrid search (dense/sparse).</p>
+                        </div>
+                        <div class="skill-bar-card">
+                            <div class="skill-info">
+                                <span class="skill-name">LLM Evaluation (Ragas)</span>
+                                <span class="skill-val">88%</span>
+                            </div>
+                            <div class="skill-progress-wrap"><div class="skill-progress" style="width: 88%"></div></div>
+                            <p class="skill-desc">Automated validation of Faithfulness, Answer Relevance, and Context Precision.</p>
+                        </div>
+                        <div class="skill-bar-card">
+                            <div class="skill-info">
+                                <span class="skill-name">Vector Databases (ChromaDB, FAISS, Pinecone)</span>
+                                <span class="skill-val">85%</span>
+                            </div>
+                            <div class="skill-progress-wrap"><div class="skill-progress" style="width: 85%"></div></div>
+                            <p class="skill-desc">Metadata filtering, vector indexing, similarity search, embeddings management.</p>
+                        </div>
+                        <div class="skill-bar-card">
+                            <div class="skill-info">
+                                <span class="skill-name">LLM APIs &amp; Fine-Tuning (Gemini, Groq, Mistral)</span>
+                                <span class="skill-val">85%</span>
+                            </div>
+                            <div class="skill-progress-wrap"><div class="skill-progress" style="width: 85%"></div></div>
+                            <p class="skill-desc">Prompt engineering, structured Pydantic parser schemas, latency optimization.</p>
+                        </div>
+                    </div>
+
+                    <!-- ML Content -->
+                    <div class="skills-category-content" data-category="ml">
+                        <div class="skill-bar-card">
+                            <div class="skill-info">
+                                <span class="skill-name">PyTorch &amp; Deep Learning</span>
+                                <span class="skill-val">85%</span>
+                            </div>
+                            <div class="skill-progress-wrap"><div class="skill-progress" style="width: 85%"></div></div>
+                            <p class="skill-desc">Neural architectures (CNNs, RNNs, Transformers), custom training loops.</p>
+                        </div>
+                        <div class="skill-bar-card">
+                            <div class="skill-info">
+                                <span class="skill-name">Diffusion Models &amp; Generative AI</span>
+                                <span class="skill-val">80%</span>
+                            </div>
+                            <div class="skill-progress-wrap"><div class="skill-progress" style="width: 80%"></div></div>
+                            <p class="skill-desc">Generative peptide design, noise schedule tuning, conditional generation.</p>
+                        </div>
+                        <div class="skill-bar-card">
+                            <div class="skill-info">
+                                <span class="skill-name">Classical Machine Learning (Scikit-learn)</span>
+                                <span class="skill-val">90%</span>
+                            </div>
+                            <div class="skill-progress-wrap"><div class="skill-progress" style="width: 90%"></div></div>
+                            <p class="skill-desc">XGBoost, Random Forest, SVM, LightGBM, clustering, dim-reduction.</p>
+                        </div>
+                        <div class="skill-bar-card">
+                            <div class="skill-info">
+                                <span class="skill-name">Optimization Algorithms</span>
+                                <span class="skill-val">82%</span>
+                            </div>
+                            <div class="skill-progress-wrap"><div class="skill-progress" style="width: 82%"></div></div>
+                            <p class="skill-desc">Multi-Objective optimization, genetic algorithms, hyperparameter tuning.</p>
+                        </div>
+                    </div>
+
+                    <!-- MLOps Content -->
+                    <div class="skills-category-content" data-category="mlops">
+                        <div class="skill-bar-card">
+                            <div class="skill-info">
+                                <span class="skill-name">Docker &amp; Containerization</span>
+                                <span class="skill-val">85%</span>
+                            </div>
+                            <div class="skill-progress-wrap"><div class="skill-progress" style="width: 85%"></div></div>
+                            <p class="skill-desc">Multi-stage Dockerfiles, light images, local sandbox staging.</p>
+                        </div>
+                        <div class="skill-bar-card">
+                            <div class="skill-info">
+                                <span class="skill-name">FastAPI &amp; REST APIs</span>
+                                <span class="skill-val">90%</span>
+                            </div>
+                            <div class="skill-progress-wrap"><div class="skill-progress" style="width: 90%"></div></div>
+                            <p class="skill-desc">Asynchronous endpoints, request/response validation with Pydantic, rate-limiting.</p>
+                        </div>
+                        <div class="skill-bar-card">
+                            <div class="skill-info">
+                                <span class="skill-name">Google Cloud Platform (GCP) &amp; BigQuery</span>
+                                <span class="skill-val">80%</span>
+                            </div>
+                            <div class="skill-progress-wrap"><div class="skill-progress" style="width: 80%"></div></div>
+                            <p class="skill-desc">Cloud storage buckets, serverless hosting, analytics warehouse queries.</p>
+                        </div>
+                        <div class="skill-bar-card">
+                            <div class="skill-info">
+                                <span class="skill-name">CI/CD &amp; Experiment Tracking</span>
+                                <span class="skill-val">75%</span>
+                            </div>
+                            <div class="skill-progress-wrap"><div class="skill-progress" style="width: 75%"></div></div>
+                            <p class="skill-desc">Git automation, GitHub Actions, monitoring model logs.</p>
+                        </div>
+                    </div>
+
+                    <!-- Data Content -->
+                    <div class="skills-category-content" data-category="data">
+                        <div class="skill-bar-card">
+                            <div class="skill-info">
+                                <span class="skill-name">Pandas, NumPy, &amp; PySpark</span>
+                                <span class="skill-val">90%</span>
+                            </div>
+                            <div class="skill-progress-wrap"><div class="skill-progress" style="width: 90%"></div></div>
+                            <p class="skill-desc">Large-scale data transformations, vectorized operations, ETL pipeline orchestration.</p>
+                        </div>
+                        <div class="skill-bar-card">
+                            <div class="skill-info">
+                                <span class="skill-name">SQL &amp; Database Design</span>
+                                <span class="skill-val">88%</span>
+                            </div>
+                            <div class="skill-progress-wrap"><div class="skill-progress" style="width: 88%"></div></div>
+                            <p class="skill-desc">Relational schema design (PostgreSQL, SQLite), query tuning, indices, CTEs.</p>
+                        </div>
+                        <div class="skill-bar-card">
+                            <div class="skill-info">
+                                <span class="skill-name">Tableau &amp; Data Visualization</span>
+                                <span class="skill-val">82%</span>
+                            </div>
+                            <div class="skill-progress-wrap"><div class="skill-progress" style="width: 82%"></div></div>
+                            <p class="skill-desc">Executive dash creation, storytelling via data, cohort analysis diagrams.</p>
+                        </div>
+                        <div class="skill-bar-card">
+                            <div class="skill-info">
+                                <span class="skill-name">EDA &amp; Statistical Modeling</span>
+                                <span class="skill-val">85%</span>
+                            </div>
+                            <div class="skill-progress-wrap"><div class="skill-progress" style="width: 85%"></div></div>
+                            <p class="skill-desc">Hypothesis testing, distributions, Matplotlib/Seaborn analytics plots.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section projects-section">
+            <div class="container">
+                <div class="section-title-wrap">
+                    <h2 class="section-title">Key <span class="gradient-text">Projects</span></h2>
+                    <p class="section-subtitle">Technical deep-dives with architecture details and performance indicators.</p>
+                </div>
+
+                <div class="projects-list">
+                    
+                    <!-- Project 1: TRAG-Dev -->
+                    <article class="project-card">
+                        <div class="project-header">
+                            <div class="project-meta">
+                                <span class="project-tag tag-cyan">GenAI</span>
+                                <span class="project-tag tag-violet">Evaluation</span>
+                            </div>
+                            <h3 class="project-title">Trustworthy RAG &amp; Hallucination Detection (TRAG-Dev)</h3>
+                        </div>
+                        
+                        <div class="project-body">
+                            <div class="project-info-pane">
+                                <p class="project-text">
+                                    Built a dual-agent RAG system that detects, penalizes, and corrects LLM hallucinations in enterprise document parsing. Engineered dynamic context retrieval pipelines and automated evaluation metrics.
+                                </p>
+                                <ul class="project-highlights">
+                                    <li><strong>Retrieval Pipeline:</strong> LangChain + ChromaDB for semantic search.</li>
+                                    <li><strong>Validation:</strong> Automated via Ragas framework.</li>
+                                    <li><strong>Outcome:</strong> Achieved <strong>0.92 Faithfulness</strong> and <strong>0.88 Context Precision</strong>.</li>
+                                </ul>
+                                <div class="project-stack">
+                                    <span class="stack-item">Python</span>
+                                    <span class="stack-item">FastAPI</span>
+                                    <span class="stack-item">Streamlit</span>
+                                    <span class="stack-item">LangChain</span>
+                                    <span class="stack-item">ChromaDB</span>
+                                    <span class="stack-item">Gemini</span>
+                                    <span class="stack-item">Ragas</span>
+                                </div>
+                            </div>
+                            
+                            <!-- Graphic Pane: Confusion Matrix -->
+                            <div class="project-graphic-pane">
+                                <h4 class="graphic-title">Classifier Performance (Hallucination Detection)</h4>
+                                <div class="confusion-matrix-container">
+                                    <div class="cm-axis cm-y-axis">Actual Class</div>
+                                    <div class="cm-grid">
+                                        <div class="cm-cell cm-header"></div>
+                                        <div class="cm-cell cm-header">Pred: Hallucinated</div>
+                                        <div class="cm-cell cm-header">Pred: Grounded</div>
+                                        
+                                        <div class="cm-cell cm-row-label">Actual: Hallucinated</div>
+                                        <div class="cm-cell cm-val cm-high-tp glow-teal" data-tip="92% True Positives (Correctly flagged hallucinations)">
+                                            <span class="pct">92%</span>
+                                            <span class="lbl">True Pos</span>
+                                        </div>
+                                        <div class="cm-cell cm-val cm-low-fn" data-tip="8% False Negatives (Missed hallucinations)">
+                                            <span class="pct">8%</span>
+                                            <span class="lbl">False Neg</span>
+                                        </div>
+                                        
+                                        <div class="cm-cell cm-row-label">Actual: Grounded</div>
+                                        <div class="cm-cell cm-val cm-low-fp" data-tip="12% False Positives (Incorrectly flagged grounded info)">
+                                            <span class="pct">12%</span>
+                                            <span class="lbl">False Pos</span>
+                                        </div>
+                                        <div class="cm-cell cm-val cm-high-tn glow-teal" data-tip="88% True Negatives (Correctly identified grounded info)">
+                                            <span class="pct">88%</span>
+                                            <span class="lbl">True Neg</span>
+                                        </div>
+                                    </div>
+                                    <div class="cm-axis cm-x-axis">Predicted Class</div>
+                                </div>
+                                <p class="graphic-caption">Interactive matrix: Hover over cells to see classification rates.</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2: Capstone Peptide Design -->
+                    <article class="project-card">
+                        <div class="project-header">
+                            <div class="project-meta">
+                                <span class="project-tag tag-green">Deep Learning</span>
+                                <span class="project-tag tag-blue">BioTech</span>
+                            </div>
+                            <h3 class="project-title">Generative AI for Antimicrobial Peptide Design (M.Tech Capstone)</h3>
+                        </div>
+                        
+                        <div class="project-body">
+                            <div class="project-info-pane">
+                                <p class="project-text">
+                                    Developing a generative framework using Diffusion Models to design antimicrobial peptides with high efficacy and low toxicity. Incorporates Multi-Objective Optimization for candidate sequences.
+                                </p>
+                                <ul class="project-highlights">
+                                    <li><strong>Framework:</strong> Diffusion models conditioned on molecular properties.</li>
+                                    <li><strong>Heuristics:</strong> BioPython &amp; RDKit for feature computation.</li>
+                                    <li><strong>Outcome:</strong> Synthesized 50+ candidate sequences with <strong>25% higher predicted activity</strong>.</li>
+                                </ul>
+                                <div class="project-stack">
+                                    <span class="stack-item">PyTorch</span>
+                                    <span class="stack-item">Diffusion Models</span>
+                                    <span class="stack-item">BioPython</span>
+                                    <span class="stack-item">RDKit</span>
+                                    <span class="stack-item">Bio-Embeddings</span>
+                                </div>
+                            </div>
+                            
+                            <!-- Graphic Pane: Interactive Training Curves -->
+                            <div class="project-graphic-pane">
+                                <h4 class="graphic-title">Training Progression (Diffusion Loss &amp; Activity)</h4>
+                                <div class="chart-widget">
+                                    <div class="chart-header">
+                                        <span class="chart-legend"><i class="dot-indigo"></i> Training Loss</span>
+                                        <span class="chart-legend"><i class="dot-cyan"></i> Val Loss</span>
+                                        <span class="chart-control" id="play-training-btn">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                                            Simulate Epochs
+                                        </span>
+                                    </div>
+                                    <div class="chart-canvas-container">
+                                        <canvas id="training-curve-canvas"></canvas>
+                                    </div>
+                                    <div class="chart-metrics-row">
+                                        <div class="mini-metric">
+                                            <span class="mm-val" id="chart-epoch-val">100</span>
+                                            <span class="mm-lbl">Epoch</span>
+                                        </div>
+                                        <div class="mini-metric">
+                                            <span class="mm-val" id="chart-loss-val">0.084</span>
+                                            <span class="mm-lbl">Loss</span>
+                                        </div>
+                                        <div class="mini-metric">
+                                            <span class="mm-val text-green">+25%</span>
+                                            <span class="mm-lbl">Antimicrobial Activity</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <p class="graphic-caption">Click "Simulate Epochs" to run the dynamic optimization plot.</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3: LLM Literature Review Agent -->
+                    <article class="project-card">
+                        <div class="project-header">
+                            <div class="project-meta">
+                                <span class="project-tag tag-violet">Agentic AI</span>
+                                <span class="project-tag tag-orange">Data Pipeline</span>
+                            </div>
+                            <h3 class="project-title">LLM-Powered Scientific Literature Review Agent</h3>
+                        </div>
+                        
+                        <div class="project-body">
+                            <div class="project-info-pane">
+                                <p class="project-text">
+                                    Created an autonomous agentic pipeline to ingest, structure, and synthesize thousands of biomedical abstracts from academic sources, drastically accelerating research synthesis.
+                                </p>
+                                <ul class="project-highlights">
+                                    <li><strong>Workflow:</strong> Map-Reduce orchestration with LangChain.</li>
+                                    <li><strong>Structured Output:</strong> Strict validation using Pydantic schemas.</li>
+                                    <li><strong>Efficiency:</strong> Reduced manual literature review times by <strong>60%</strong>.</li>
+                                </ul>
+                                <div class="project-stack">
+                                    <span class="stack-item">Python</span>
+                                    <span class="stack-item">LangChain</span>
+                                    <span class="stack-item">Gemini</span>
+                                    <span class="stack-item">BioPython</span>
+                                    <span class="stack-item">SQLAlchemy</span>
+                                    <span class="stack-item">SQLite</span>
+                                </div>
+                            </div>
+                            
+                            <!-- Graphic Pane: Architecture Flow -->
+                            <div class="project-graphic-pane">
+                                <h4 class="graphic-title">Agentic Workflow Topology</h4>
+                                <div class="flowchart-container">
+                                    <!-- Embedded clean SVG architectural flowchart -->
+                                    <svg viewBox="0 0 400 240" class="flow-svg">
+                                        <defs>
+                                            <linearGradient id="glow-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                                <stop offset="0%" stop-color="#6366f1" />
+                                                <stop offset="100%" stop-color="#06b6d4" />
+                                            </linearGradient>
+                                        </defs>
+                                        <!-- Nodes -->
+                                        <!-- Step 1 -->
+                                        <rect x="10" y="90" width="80" height="40" rx="6" fill="#1e293b" stroke="#06b6d4" stroke-width="1.5" />
+                                        <text x="50" y="115" fill="#f8fafc" font-size="10" font-family="Fira Code, monospace" text-anchor="middle">Ingest PDFs</text>
+                                        
+                                        <!-- Arrow 1 -->
+                                        <path d="M 90 110 L 120 110" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+                                        
+                                        <!-- Step 2: Splitter / Map Agent -->
+                                        <rect x="120" y="30" width="100" height="50" rx="6" fill="#1e293b" stroke="#6366f1" stroke-width="1.5" />
+                                        <text x="170" y="55" fill="#f8fafc" font-size="9" font-family="Outfit, sans-serif" text-anchor="middle">Map Agent</text>
+                                        <text x="170" y="68" fill="#94a3b8" font-size="8" font-family="Inter, sans-serif" text-anchor="middle">(Extract Entities)</text>
+
+                                        <rect x="120" y="140" width="100" height="50" rx="6" fill="#1e293b" stroke="#6366f1" stroke-width="1.5" />
+                                        <text x="170" y="165" fill="#f8fafc" font-size="9" font-family="Outfit, sans-serif" text-anchor="middle">Map Agent</text>
+                                        <text x="170" y="178" fill="#94a3b8" font-size="8" font-family="Inter, sans-serif" text-anchor="middle">(Verify Claims)</text>
+
+                                        <!-- Connections to Map -->
+                                        <path d="M 90 110 L 105 110 L 105 55 L 120 55" fill="none" stroke="#475569" stroke-width="1.5" />
+                                        <path d="M 90 110 L 105 110 L 105 165 L 120 165" fill="none" stroke="#475569" stroke-width="1.5" />
+
+                                        <!-- Arrows out of Map -->
+                                        <path d="M 220 55 L 235 55 L 235 110 L 250 110" fill="none" stroke="#475569" stroke-width="1.5" />
+                                        <path d="M 220 165 L 235 165 L 235 110 L 250 110" fill="none" stroke="#475569" stroke-width="1.5" />
+
+                                        <!-- Step 3: Reduce / Synthesis -->
+                                        <rect x="250" y="85" width="130" height="50" rx="6" fill="url(#glow-grad)" stroke="none" />
+                                        <text x="315" y="108" fill="#ffffff" font-weight="bold" font-size="10" font-family="Outfit, sans-serif" text-anchor="middle">Reduce / DB Synthesis</text>
+                                        <text x="315" y="122" fill="#e0e7ff" font-size="8" font-family="Inter, sans-serif" text-anchor="middle">Pydantic Parser &amp; SQLite</text>
+                                        
+                                        <!-- Feedback Loop -->
+                                        <path d="M 315 135 L 315 210 L 50 210 L 50 130" fill="none" stroke="#10b981" stroke-dasharray="4,4" stroke-width="1.5" />
+                                        <text x="180" y="202" fill="#10b981" font-size="8" font-family="Inter, sans-serif" text-anchor="middle">Recursive Iteration Loop (If missing claims)</text>
+                                    </svg>
+                                </div>
+                                <p class="graphic-caption">Asynchronous flow showing Map-Reduce entities extraction with validation loops.</p>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Career Timeline Section -->
+        <section id="experience" class="section experience-section">
+            <div class="container">
+                <div class="section-title-wrap">
+                    <h2 class="section-title">Work <span class="gradient-text">Experience</span></h2>
+                    <p class="section-subtitle">Over three years of professional deployment in data pipelines, analytics, and AI engineering.</p>
+                </div>
+
+                <div class="timeline">
+                    <!-- Experience 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Aug 2025 – Present</div>
+                        <div class="timeline-content card-glass">
+                            <h3 class="role-title">Senior Automation Engineer - Data &amp; AI</h3>
+                            <h4 class="company-name">Tracxn Technologies Limited | Bangalore, India</h4>
+                            <ul class="role-bullets">
+                                <li>Architected scalable AI ingestion pipelines using Python, LangChain, and BeautifulSoup, processing <strong>1,000+ unstructured news articles daily</strong>.</li>
+                                <li>Deployed custom LLM agents for entity extraction and metadata tagging, reducing manual curation time by <strong>40%</strong>.</li>
+                                <li>Engineered resilient scraping architectures with dynamic retries, achieving <strong>99.8% pipeline uptime</strong> and reducing failures by 70%.</li>
+                                <li>Built internal Streamlit dashboards for real-time monitoring of pipeline health, model performance, and data quality.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Experience 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Aug 2023 – Jul 2025</div>
+                        <div class="timeline-content card-glass">
+                            <h3 class="role-title">Automation Engineer</h3>
+                            <h4 class="company-name">Tracxn Technologies Limited | Bangalore, India</h4>
+                            <ul class="role-bullets">
+                                <li>Developed and orchestrated **20+ automated ETL pipelines** using Python, SQL, and Google Apps Script, reducing data operations workload by 30%.</li>
+                                <li>Optimized large-scale data transformations with Pandas and NumPy, achieving **99% data accuracy** for critical VC-tracking metrics.</li>
+                                <li>Streamlined cross-platform data synchronization by integrating REST APIs between databases and SaaS systems.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Experience 3 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Jan 2023 – Jul 2023</div>
+                        <div class="timeline-content card-glass">
+                            <h3 class="role-title">Web Developer Intern - Data Visualization</h3>
+                            <h4 class="company-name">Jawaharlal Nehru University (JNU) | Delhi, India</h4>
+                            <ul class="role-bullets">
+                                <li>Developed a full-stack portal for analyzing clinical research data (COVID-19 &amp; Malignancy) using ReactJS, Node.js, MongoDB, and MySQL.</li>
+                                <li>Designed interactive medical analytical dashboards using Tableau to visualize clinical trends.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Certifications Section -->
+        <section id="education" class="section education-section">
+            <div class="container">
+                <div class="section-title-wrap">
+                    <h2 class="section-title">Education &amp; <span class="gradient-text">Credentials</span></h2>
+                    <p class="section-subtitle">Academic foundations and industry-recognized certifications.</p>
+                </div>
+
+                <div class="edu-grid">
+                    <!-- Academic 1 -->
+                    <div class="edu-card glow-card">
+                        <div class="edu-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg>
+                        </div>
+                        <div class="edu-details">
+                            <span class="edu-duration">2025 – 2027 (Ongoing)</span>
+                            <h3 class="edu-degree">M.Tech in Data Science &amp; AI</h3>
+                            <span class="edu-inst">IIIT Dharwad, India (Remote)</span>
+                        </div>
+                    </div>
+
+                    <!-- Academic 2 -->
+                    <div class="edu-card glow-card">
+                        <div class="edu-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg>
+                        </div>
+                        <div class="edu-details">
+                            <span class="edu-duration">2021 – 2023</span>
+                            <h3 class="edu-degree">M.Sc in Biotechnology</h3>
+                            <span class="edu-inst">Sharda University, Noida, India</span>
+                        </div>
+                    </div>
+
+                    <!-- Academic 3 -->
+                    <div class="edu-card glow-card">
+                        <div class="edu-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg>
+                        </div>
+                        <div class="edu-details">
+                            <span class="edu-duration">2018 – 2021</span>
+                            <h3 class="edu-degree">B.Sc in Life Sciences</h3>
+                            <span class="edu-inst">University of Delhi, Delhi, India</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="certs-section">
+                    <h3 class="certs-title">Certifications &amp; Accreditations</h3>
+                    <div class="certs-list">
+                        <div class="cert-item">
+                            <svg class="cert-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"/><path d="M8.21 13.89L7 23l5-3 5 3-1.21-9.12"/></svg>
+                            <div class="cert-info">
+                                <span class="cert-name">Machine Learning in Production (MLOps)</span>
+                                <span class="cert-issuer">Coursera (Mar 2026)</span>
+                            </div>
+                        </div>
+                        <div class="cert-item">
+                            <svg class="cert-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"/><path d="M8.21 13.89L7 23l5-3 5 3-1.21-9.12"/></svg>
+                            <div class="cert-info">
+                                <span class="cert-name">Python Django - The Practical Guide</span>
+                                <span class="cert-issuer">Udemy (Nov 2024)</span>
+                            </div>
+                        </div>
+                        <div class="cert-item">
+                            <svg class="cert-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"/><path d="M8.21 13.89L7 23l5-3 5 3-1.21-9.12"/></svg>
+                            <div class="cert-info">
+                                <span class="cert-name">R for Data Science &amp; SAS Programming</span>
+                                <span class="cert-issuer">Accredited Programs</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="container contact-container">
+                <div class="contact-info">
+                    <h2 class="section-title">Start a <span class="gradient-text">Conversation</span></h2>
+                    <p class="contact-desc">
+                        Are you a hiring manager looking to fill a Senior ML, AI, or Data Science position? Let's discuss how my experience in GenAI applications and high-throughput pipelines can contribute to your team.
+                    </p>
+                    
+                    <div class="contact-details">
+                        <div class="cd-item">
+                            <div class="cd-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            </div>
+                            <div class="cd-text">
+                                <span class="cd-label">Direct Email</span>
+                                <a href="mailto:deepajain2926@gmail.com" class="cd-val">deepajain2926@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="cd-item">
+                            <div class="cd-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            </div>
+                            <div class="cd-text">
+                                <span class="cd-label">Call / WhatsApp</span>
+                                <a href="tel:+918800609167" class="cd-val">+91-8800609167</a>
+                            </div>
+                        </div>
+                        <div class="cd-item">
+                            <div class="cd-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </div>
+                            <div class="cd-text">
+                                <span class="cd-label">Location</span>
+                                <span class="cd-val">Bangalore, India (Open to Remote/Relocation)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-chat-container card-glass">
+                    <div class="chat-header">
+                        <div class="chat-avatar-wrap">
+                            <div class="chat-avatar">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="10" rx="2"/><circle cx="12" cy="5" r="2"/><path d="M12 7v4M8 15h.01M16 15h.01"/></svg>
+                            </div>
+                            <span class="online-dot"></span>
+                        </div>
+                        <div class="chat-header-info">
+                            <span class="chat-name">Deepa's Copilot</span>
+                            <span class="chat-status">AI Agent (Online)</span>
+                        </div>
+                    </div>
+                    <div class="chat-messages" id="chat-messages-box">
+                        <div class="chat-bubble bot-msg">
+                            Hi! I'm Deepa's virtual agent. How can I help you today?
+                        </div>
+                    </div>
+                    <div class="chat-options-pane" id="chat-options-box">
+                        <button class="chat-opt-btn" data-next="hire">💼 We are hiring for an ML/AI role</button>
+                        <button class="chat-opt-btn" data-next="collab">🤝 Project Collaboration / Query</button>
+                        <button class="chat-opt-btn" data-next="hello">👋 Just saying hello!</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-left">
+                <span class="footer-logo">&lt;Deepa.AI /&gt;</span>
+                <p class="footer-tagline">Optimizing workflows. Generating solutions. Engineering intelligence.</p>
+            </div>
+            <div class="footer-right">
+                <p class="copyright">&copy; 2026 Deepa Jain. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="https://linkedin.com/in/deepa-jain-a110771b0" target="_blank" rel="noopener">LinkedIn</a>
+                    <a href="https://github.com/DeepaJain29" target="_blank" rel="noopener">GitHub</a>
+                    <a href="#about">Back to Top</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
